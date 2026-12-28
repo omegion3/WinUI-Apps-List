@@ -245,59 +245,9 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 51 apps that were recently added to list!
+Last 1 apps that were recently added to list!
 
-- `WDM` [Adobe Camera Profiles Unlocker](https://github.com/phanxuanquang/Adobe-Camera-Profiles-Unlocker) <sup>`FOSS`</sup>
-- `WDM` `WDA` [BetterClipboard](https://github.com/Nucs/BetterClipboard) <sup>`FOSS`</sup>
-- `WD` [Camera Watermark](https://github.com/qianchuan0124/camera-water-mark) <sup>`FOSS`</sup>
-- `WDM` [CanvasMind](https://github.com/martin98-afk/CanvasMind) <sup>`FOSS`</sup>
-- `WDM` [Claude Usage for Windows](https://github.com/sr-kai/claudeusagewin) <sup>`FOSS`</sup>
-- `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
-- `WDM` [Comrade](https://github.com/antoniovazquezblanco/Comrade) <sup>`FOSS`</sup>
-- `WDM` [DingLater](https://github.com/zJay26/DingLater) <sup>`FOSS`</sup>
-- `WD` [DocWen](https://github.com/ZHYX91/docwen) <sup>`FOSS`</sup>
-- `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
-- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) `💰` <sup>`FOSS`</sup>
-- `WDM` [FluentSetup](https://github.com/TIANLI0/FluentSetup) <sup>`FOSS`</sup>
-- `WDM` [FluentTweaker](https://github.com/builtbybel/FluentTweaker)
-- `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
-- `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) <sup>`FOSS`</sup>
-- `WDM` [GuanLan](https://github.com/48645970/guanlan) <sup>`FOSS`</sup>
-- `WDM` [HDREZKA](https://github.com/eddinwork/HDREZKA) <sup>`FOSS`</sup>
-- `WDM` [Hermes Desktop](https://github.com/RedWoodOG/Hermes-Desktop)
-- `WDM` [Integrated Mod Manager](https://github.com/uyujkk/Integrated_Mod_Manager) <sup>`FOSS`</sup>
-- `WD` `🎨` [KeePass Fluent Theme](https://github.com/WestMc002/KeePass-Fluent-Theme) <sup>`FOSS`</sup>
-- `WDM` [Lyric2TTML](https://github.com/6hdj/lrc-ttml) <sup>`FOSS`</sup>
-- `WDM` [Momoka](https://github.com/cudamin/Momoka) <sup>`FOSS`</sup>
-- `WDA` [mpvw](https://github.com/ikas-mc/mpv-winui-player) <sup>`FOSS`</sup>
-- `WDM` [MV2 Launcher](https://github.com/onlytrisdev/chrome-enable-mv2)
-- `WD` [Nlight](https://github.com/brandonzorn/Nlight) <sup>`FOSS`</sup>
-- `WDM` [OmenXHub](https://github.com/MasonDye/OmenXHub) <sup>`FOSS`</sup>
-- `WD` [PDFKram](https://github.com/eXpl0it3r/pdfkram) <sup>`FOSS`</sup>
-- `WDM` [Porthole](https://github.com/celloza/porthole) <sup>`FOSS`</sup>
-- `WDM` [PrintDialogX](https://github.com/Fei-Sheng-Wu/PrintDialogX) <sup>`FOSS`</sup>
-- `WDM` [Pulse](https://github.com/pooriyayt/pulse-system-monitor)
-- `WD` [Remio](https://remio.net/?ct=gh-winui)
-- `WDM` [Remote Buddy](https://github.com/zfdang/remote-buddy-windows) <sup>`FOSS`</sup>
-- `WDM` [ReWeave](https://apps.microsoft.com/detail/9mx4pfccv3rc)
-- `WDM` [ShadowViewer](https://github.com/kitUIN/ShadowViewer) <sup>`FOSS`</sup>
-- `WDM` [ShellThumbs](https://github.com/jishnu-kv/ShellThumbs) <sup>`FOSS`</sup>
-- `WD` [SikaTimeTracker](https://github.com/Jamesika/SikaTimeTracker) <sup>`FOSS`</sup>
-- `WDM` [SuperCalc](https://github.com/CS-LX/SuperCalc) <sup>`FOSS`</sup>
-- `WDM` [Tailscale](https://tailscale.com/download/windows)
-- `WDM` [TVBox for Windows](https://github.com/blueberry2568/TVBox-for-Windows) <sup>`FOSS`</sup>
-- `WDM` `WDA` [Unisky](https://apps.microsoft.com/detail/9MXTS7G6FCHX) <sup>`FOSS`</sup>
-- `WDM` `WDA` [VigilWatt](https://github.com/evren-oct/vigil-watt) <sup>`FOSS`</sup>
-- `WDA` [vPaste](https://github.com/Loxonl/vPaste-desktop) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/Loxonl/vPaste-desktop/main/src-tauri/icons/icon.png -->
-- `WDM` [Voidstrap](https://github.com/KloBraticc/Voidstrap) <sup>`FOSS`</sup>
-- `WDM` [Volumey](https://github.com/G-Stas/Volumey) <sup>`FOSS`</sup>
-- `WDA` [wiina](https://github.com/RareSpecies233/wiina) <sup>`FOSS`</sup>
-- `WDM` [WinBitTorrent](https://github.com/Gorbachevvv/winBitTorrent) <sup>`FOSS`</sup>
-- `WD` [Workivo: Work & Time Tracker](https://apps.microsoft.com/detail/9N4L3JM262D6?cid=workivo_fluentdeck)
-- `WDM` [Xampp Multidomain Manager](https://github.com/amirandev/Xampp-Multidomain-Manager-Windows)
-- `WD` [YolanLive](https://github.com/ShenShenSshen/YolanLive) <sup>`FOSS`</sup>
-- `WDM` `WDA` [ZapWin](https://github.com/joseemdc/ZapWin) <sup>`FOSS`</sup> <!-- logo: https://raw.githubusercontent.com/joseemdc/ZapWin/refs/heads/main/docs/icon.png -->
-- `WDA` [zinc](https://github.com/zerebos/zinc) <sup>`FOSS`</sup>
+- `WDM` [ReGram](https://github.com/oviron/regram) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
