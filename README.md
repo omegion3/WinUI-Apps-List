@@ -211,6 +211,7 @@ This list is solely a compilation of apps that adopt the WinUI 3 Design guidelin
 | **`WD`** | Apps that follow WinUI 3 Design Only. |
 | **`WDM`** | Apps that have both WinUI 3 design and Mica Material. |
 | **`WDA`** | Apps that have both WinUI 3 design and Acrylic Material. |
+| **`FORK`** | Apps that have been forked. |
 | `💰` | Paid Apps! |
 | `🎨` | Theme! |
 | `📆 Planned` | Apps that are in development |
@@ -1193,7 +1194,7 @@ Last 1 apps that were recently added to list!
 ### Telegram
 
 - `WDM` [Unigram](https://apps.microsoft.com/store/detail/unigram%E2%80%94telegram-for-windows/9N97ZCKPD60Q) <sup>`FOSS`</sup>
-  - `WDM` [ReGram](https://github.com/oviron/regram) <sup>`FOSS`</sup>
+  - `FORK` [ReGram](https://github.com/oviron/regram) <sup>`FOSS`</sup>
 ### VK
 
 - `WDM` [Laney](https://apps.microsoft.com/detail/9MSPLCXVN1M5)
