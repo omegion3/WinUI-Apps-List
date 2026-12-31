@@ -248,7 +248,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 Last 1 apps that were recently added to list!
 
-- `WDM` [ReGram](https://github.com/oviron/regram) <sup>`FOSS`</sup>
+- `FORK` [ReGram](https://github.com/oviron/regram) <sup>`FOSS`</sup>
 
 <sub>[📑 Table Of Contents](#-table-of-contents)</sub>
 
